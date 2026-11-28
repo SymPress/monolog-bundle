@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 where applicable.
 
+## 1.1.10 — 2026-11-28
+
+- Update the locked Symfony components to 8.1.12 for the November 25 security advisories.
+
 ## 1.1.9 — 2026-11-23
 
 - Send default and security audit log records to PHP's error log when today's log file exists but cannot be written, for example because WP-CLI or cron created it as another Unix user. Log calls no longer throw, so logins and other audited hooks keep working.
