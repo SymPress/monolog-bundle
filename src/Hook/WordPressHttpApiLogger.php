@@ -34,8 +34,11 @@ final class WordPressHttpApiLogger
     }
 
     /** @param array<string, mixed> $parsedArgs */
-    public function record(mixed $response, string $context, string $class, array $parsedArgs, string $url): void
+    public function record(mixed $response, string $context, string $class, array $parsedArgs, mixed $url): void
     {
+        // WordPress passes false for a URL it rejected.
+        $url = is_string($url) ? $url : '';
+
         if ($context !== 'response') {
             return;
         }
