@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 where applicable.
 
+## 1.1.12 — 2026-12-23
+
+### Security
+
+- Accept the `false` that WordPress passes to `http_api_debug` for a URL it rejected. Previously the HTTP API logger threw a `TypeError`, so a post with such a URL, for example in an RSS block, broke every page and feed that rendered it.
+
 ## 1.1.11 — 2026-12-18
 
 - Update affected Symfony components in the lock file to 8.1.15.
